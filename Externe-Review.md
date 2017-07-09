@@ -1,1 +1,13 @@
-ggg
+# Externe Review
+### Name des Reviewers
+Yanting Zhang
+### Name des Entwicklers
+Zhou Wang
+### Dateien
+Door_status.ino
+### git-Revision (git log)
+305749cd0243ff2e89f194c84dcff7bc2df7ca1b
+### Untersuchte Funktionalität
+Durch Arduino-Kit den Türzustand(open oder close) überprüfen.
+### Reviewergebnisse
+Das Programm kann sehr genau die Abstand von der Tür messen und den Türzustand richtig beurteilen.
