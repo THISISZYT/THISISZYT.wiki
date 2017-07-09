@@ -1,6 +1,6 @@
-### A05: Das Programmanlauf und Spielergebnis wird klar auf dcdisplay darstellen. 
+### A05: Das Programmanlauf und Spielergebnis wird klar auf Lcdisplay darstellen. 
 
-1. "Halloworld" auf dcdisply darstellen. Die Verbingdung von Dcdisply und Arduino Board feststllen.
+1. "Halloworld" auf dcdisply darstellen. Die Verbingdung von Lcdisply und Arduino Board feststllen.
 2. Command    lcd.setCursor(0, 1);lcd blink(); lcd.cursor();   lerning.
 3. die Darstellung von Anlauf und Spielergebnis programmieren.
 
